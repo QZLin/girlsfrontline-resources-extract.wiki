@@ -1,26 +1,26 @@
-＃导入AssetBundle文件
+# 导入AssetBundle文件
 
-##什么是AssetBundle
+## 什么是AssetBundle
 
 捆绑Unity使用的资产（即资源）的文件。少女前线使用扩展名* .ab。
 
-##从设备导入到PC
+## 从设备导入到PC
 
 它基于使用Android 4.4（KitKat）的NoxPlayer，因此根据您的环境可能有所不同。由于必须在PC上工作，因此建议尽可能使用Android仿真器。
 
 1.下载完Girls'Frontline的所有数据后，使用“ ES File Explorer”转到下面的路径。
     -中文操作员服务器
-        >（内部存储）/Android/data/com.digitalsky.girlsfrontline.cn/files/Android / *。ab
+        >（内部存储）/Android/data/com.digitalsky.girlsfrontline.cn/files/Android/*.ab
 
-    -中国biribiri服务器
-        >（内部存储）/Android/data/com.digitalsky.girlsfrontline.cn.bili/files/Android / *。ab
+    -中国bilibili服务器
+        >（内部存储）/Android/data/com.digitalsky.girlsfrontline.cn.bili/files/Android/*.ab
 
     -韩国服务器
-        >（内部存储）/Android/data/kr.twxy.and.snqx/files/Android / *。ab
+        >（内部存储）/Android/data/kr.twxy.and.snqx/files/Android/*.ab
 
-    -中国biribiri服务器
-        >（内部存储）/Android/data/kr.twxy.and.snqx/files/Android / *。ab
-2.将文件粘贴到您的PC。对于NoxPlayer，将其粘贴到/ mnt / shared / Other中，然后在PC的Nox_share文件夹中找到它。
+    -中国bilibili服务器
+        >（内部存储）/Android/data/kr.twxy.and.snqx/files/Android/*.ab
+2.将文件粘贴到您的PC。对于NoxPlayer，将其粘贴到/ mnt/shared/Other中，然后在PC的Nox_share文件夹中找到它。
 
 ## AssetBundle文件分类
 - 注意
@@ -28,7 +28,7 @@
 
     *可能缺少文件或描述不正确的文件。始终欢迎您提供报告。
 
-    *在更新客户端版本** 2.012 **之后，与音频相关的现有AssetBundle消失了，并更改为`.acb.bytes`格式。
+    *在更新客户端版本** 2.012 **之后，与音频相关的现有AssetBundle消失了，并更改为`.acb.bytes`格式。**
 
 -`asset_textes.ab`
     -包含游戏中几乎所有使用的文字。
@@ -49,7 +49,7 @@
     -假定除图像外的数据文件已加密。
 
 -`resource_avgtexture（number）.ab`
-    -包含主要用于游戏故事的CG / BG图像。
+    -包含主要用于游戏故事的CG/BG图像。
 
 -`resource_cardavatar.ab`
     -包含ID卡中使用的图标的图像。
@@ -63,7 +63,7 @@
 -`resource_icon_（name）.ab`
     -包含游戏中使用的图标。
 
-        姓名|解释
+        姓名 | 解释
         ----- | ----
         成就图标|成就图标
         表情符号|战术玩偶住宿SD泡泡
