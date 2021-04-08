@@ -20,7 +20,7 @@
 
     - 中国bilibili服务器
         >(内部存储)/Android/data/kr.twxy.and.snqx/files/Android/*.ab
-2. 将文件粘贴到您的PC。对于NoxPlayer，将其粘贴到/ mnt/shared/Other中，然后在PC的Nox_share文件夹中找到它。
+2. 将文件粘贴到您的PC。对于NoxPlayer，将其粘贴到/mnt/shared/Other中，然后在PC的Nox_share文件夹中找到它。
 
 ## AssetBundle文件分类
 - 注意
@@ -34,18 +34,18 @@
     - 包含游戏中几乎所有使用的文字。
 
 - `charactor_(name).ab`
-    - 有战术人型，铁血和正规士兵，NPC以及SD图像和数据的插图。
+    - 有战术人型，铁血和军方，NPC以及SD图像和数据的插图。
     - 根据资源的类型，可以在名称后添加其他描述。自更新以来，spine2d数据和插图有时是分开的。
 
         附加说明 | 解释
         -------- | ----
-        _(数字) | 皮肤编号
-        _he |审查的
-        _spine | spine2d(娃娃SD)数据
-        ~~ _jpvoice ~~ | ~~日语音频数据~~
+        \_(数字) | 皮肤编号
+        \_he | 审查的
+        \_spine | spine2d(娃娃SD)数据
+        ~~_jpvoice~~ | ~~日语音频数据~~
 
 - `live2d_(name).ab`
-    - 战术娃娃，战术童话和背景的Live2D数据被存储。
+    - 战术人型，战术童话和背景的Live2D数据被存储。
     - 假定除图像外的数据文件已加密。
 
 - `resource_avgtexture(number).ab`
@@ -65,18 +65,18 @@
 
         姓名 | 解释
         ----- | ----
-        成就图标 | 成就图标
-        表情符号 | 战术人型住宿SD泡泡
-        敌人红色(铁血，正规军等)图标
-        **设备** | **设备**
-        家具_(名称) | 旅馆家具图标
-        礼物 | 礼物(棒糖，蛋糕，皮等)
-        项目 | 工具，资源，商店商品图标
-        徽标 | 格里芬，Cheolblood，正规军徽标
-        奖牌 | 装饰背景标志
-        奖牌 | 装饰图标
-        任务 | 全球总任务形象
-        行动 | 活动全球任务图片
+        achievementicon | 成就图标
+        emoji | 战术人型住宿SD泡泡
+        enemy | (铁血，军方等)图标
+        **equip** | **设备**
+        furniture_(name) | 旅馆家具图标
+        gift | 礼物(棒糖，蛋糕，皮等)
+        item | 工具，资源，商店商品图标
+        logo | 格里芬，Cheolblood，军方徽标
+        medalflagbg | 装饰背景标志
+        medalicon | 装饰图标
+        mission | 全球总任务形象
+        ops | 活动全球任务图片
 
 - `resource_notebook.ab`
     - 包含用于咖啡馆记录簿的资源。
@@ -92,13 +92,13 @@
 
         姓名 | 解释
         --- | ---
-        活动地图 | 通用全局资源(背景，子画面，按钮等)
+        activemap | 通用全局资源(背景，子画面，按钮等)
         activityops |活动的全球资源(单一性，深入研究等)
-        Battlebackground.ab |战斗中的背景图片
+        battlebackground.ab |战斗中的背景图片
         cardbg |身份证背景图片
-        宿舍| ~~ ?? ~~
-        效果| ~~估计是枪口的火焰效果~~
-        笔记本| Cafe Recorder资源
+        dorm | ~~??~~
+        effect | ~~估计是枪口的火焰效果~~
+        notebook | Cafe Recorder资源
         ui | UI资源(按钮，技能图标等)
 
 - `(名称).acb.bytes`
